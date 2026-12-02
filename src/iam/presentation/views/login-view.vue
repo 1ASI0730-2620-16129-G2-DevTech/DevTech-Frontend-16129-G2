@@ -67,8 +67,12 @@ async function submit() {
       </p>
 
       <small>{{ t("login.demo-hint") }}</small>
-      <small><strong>{{ t("login.demo-email") }}</strong> {{ t("login.demo-email-value") }}</small>
-      <small><strong>{{ t("login.demo-password") }}</strong> {{ t("login.demo-password-value") }}</small>
+      <small><strong>{{ t("login.demo-segment-2") }}</strong></small>
+      <small><strong>{{ t("login.demo-user") }}</strong> {{ t("login.demo-segment-2-user") }}</small>
+      <small><strong>{{ t("login.demo-password") }}</strong> {{ t("login.demo-segment-2-password") }}</small>
+      <small><strong>{{ t("login.demo-segment-1") }}</strong></small>
+      <small><strong>{{ t("login.demo-user") }}</strong> {{ t("login.demo-segment-1-user") }}</small>
+      <small><strong>{{ t("login.demo-password") }}</strong> {{ t("login.demo-segment-1-password") }}</small>
     </form>
   </section>
 </template>

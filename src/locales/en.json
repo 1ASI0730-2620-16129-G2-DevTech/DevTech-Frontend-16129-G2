@@ -33,10 +33,14 @@
     "register": "Sign up",
     "forgot-password": "Forgot your password?",
     "demo-hint": "Demo credentials:",
-    "demo-email": "Email:",
-    "demo-password": "Password:",
-    "demo-email-value": "rosa.diaz{'@'}example.com",
-    "demo-password-value": "1234567"
+    "demo-segment-2": "Segment 2",
+    "demo-segment-2-user": "rosa.diaz@example.com",
+    "demo-segment-2-password": "1234567",
+    "demo-segment-1": "Segment 1",
+    "demo-segment-1-user": "Segmento1",
+    "demo-segment-1-password": "12345678",
+    "demo-user": "User:",
+    "demo-password": "Password:"
   },
   "register": {
     "title": "Create account",
