@@ -34,7 +34,7 @@
     "forgot-password": "¿Olvidaste tu contraseña?",
     "demo-hint": "Credenciales de prueba:",
     "demo-segment-2": "Segmento 2",
-    "demo-segment-2-user": "rosa.diaz@example.com",
+    "demo-segment-2-user": "rosa.diaz{'@'}example.com",
     "demo-segment-2-password": "1234567",
     "demo-segment-1": "Segmento 1",
     "demo-segment-1-user": "Segmento1",
