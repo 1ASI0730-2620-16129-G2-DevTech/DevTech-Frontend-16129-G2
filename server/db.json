@@ -103,6 +103,14 @@
       "email": "rosa.diaz@example.com",
       "role": "shift-manager",
       "password": "1234567"
+    },
+    {
+      "id": "VN002",
+      "iamId": "01a236d4-2b1a-73ce-9934-92126de0ffc3",
+      "username": "Gabriel",
+      "email": "gabo52105@gmail.com",
+      "password": "12345678",
+      "role": "shift-manager"
     }
   ],
   "operation-tasks": [

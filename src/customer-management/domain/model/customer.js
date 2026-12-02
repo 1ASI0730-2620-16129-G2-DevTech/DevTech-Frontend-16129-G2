@@ -1,5 +1,6 @@
 import { ValidationError } from "../../../shared/domain/model/errors.js";
 import { DOCUMENT_LENGTH, DocumentType } from "./document-type.js";
+import { validate as isUuid } from "uuid";
 
 /**
  * Customer registered by the laundry. Identified by a code such as CL001.
@@ -22,8 +23,8 @@ export class Customer {
      * @param {string} [params.address]
      */
     constructor({ id, fullName, phone, documentType, documentNumber, address = "" }) {
-        if (typeof id !== "string" || !/^CL\d{3,}$/.test(id)) {
-            throw new ValidationError("Customer id must follow the CL000 format");
+        if (typeof id !== "string" || (!/^CL\d{3,}$/.test(id) && !isUuid(id))) {
+            throw new ValidationError("Customer id must be a UUID or a CL code");
         }
         if (typeof fullName !== "string" || fullName.trim() === "") {
             throw new ValidationError("Customer full name must not be empty");

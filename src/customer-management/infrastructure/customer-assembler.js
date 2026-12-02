@@ -7,11 +7,17 @@ export class CustomerAssembler {
     static toEntityFromResource(resource) {
         return new Customer({
             id: resource.id,
-            fullName: resource.fullName,
-            phone: resource.phone,
+            fullName: [resource.firstName, resource.lastName].join(" "),
+            phone: resource.phoneNumber,
             documentType: resource.documentType,
             documentNumber: resource.documentNumber,
-            address: resource.address,
+            address: [
+                resource.street,
+                resource.number,
+                resource.city,
+                resource.postalCode,
+                resource.country
+            ].filter(Boolean).join(", ")
         });
     }
 

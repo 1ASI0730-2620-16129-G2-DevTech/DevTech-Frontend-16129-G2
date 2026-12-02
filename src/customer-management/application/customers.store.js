@@ -33,12 +33,14 @@ export const useCustomersStore = defineStore("customers", () => {
      * Registers a new customer with the next free CL code.
      * @returns {Promise<Customer|null>}
      */
-    async function createCustomer({fullName, phone, documentType, documentNumber, address}) {
+    async function createCustomer(form) {
         errors.value = [];
         try {
-            const id = await customersApi.getNextCustomerCode();
-            const customer = new Customer({id, fullName, phone, documentType, documentNumber, address});
-            const response = await customersApi.createCustomer(CustomerAssembler.toResourceFromEntity(customer));
+            const response = await customersApi.createCustomer({
+                ...form,
+                customerId: crypto.randomUUID()
+            });
+
             const created = CustomerAssembler.toEntityFromResource(response.data);
             customers.value = [...customers.value, created];
             return created;
